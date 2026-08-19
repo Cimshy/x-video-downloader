@@ -2,6 +2,12 @@
 
 一款适用于 Windows 的简洁桌面工具，用来下载公开 X/Twitter 帖子中的最高画质视频。
 
+## 下载 Windows 版
+
+- [下载最新版 X 视频下载器](https://github.com/Cimshy/x-video-downloader/releases/latest)
+
+下载压缩包并解压后，双击 `X视频下载器.exe` 即可使用。
+
 ## 使用方法
 
 1. 双击 `X视频下载器.exe`。
